@@ -1,0 +1,9 @@
+pandas
+numpy
+chromadb
+sentence-transformers
+tqdm
+python-dotenv
+ollama
+streamlit
+transformers
